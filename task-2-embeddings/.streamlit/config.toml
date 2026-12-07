@@ -1,0 +1,8 @@
+# colour theme so the whole app uses one consistent palette
+[theme]
+base = "light"
+primaryColor = "#3b5bdb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6fb"
+textColor = "#1f2937"
+font = "sans serif"
